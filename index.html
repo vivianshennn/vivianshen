@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Vivian Shen | Research, Design &amp; Human Behavior</title>
+<meta content="Vivian Shen, UC Berkeley student. UX research and design for the gap between wanting to do something and doing it." name="description"/>
+<!--
+  EDIT GUIDE
+  - Yellow highlights (class "todo") = things only you know: numbers, results, links. Search "todo".
+  - Screenshots: put files in /images using the names shown in each tinted box. The box vanishes once the image loads.
+  - Colors: the --c-* values below. Each page uses one, like your photography site.
+-->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://use.typekit.net/mze4xdr.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Just+Another+Hand&amp;family=Italianno&amp;family=Cormorant+Garamond:wght@500;600;700&amp;display=swap" rel="stylesheet"/>
+
+<style>@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&family=Italianno&family=Cormorant+Garamond:wght@400;500;600&display=swap');
+:root{--paper:#FDFDF6;--ink:#17292B;--navy:#17343A;--blue:#4C7695;--sage:#A8B9A0;--sage-pale:#E8EDE3;--lav:#E9E5ED;--sand:#F1EEE5;--line:rgba(23,41,43,.22);--serif:'DM Serif Display','Cormorant Garamond',Georgia,serif;--body:'DM Sans',Arial,sans-serif;--script:'Italianno',cursive;--text:'Cormorant Garamond',Georgia,serif;--accent:var(--navy)}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}body{background:var(--paper);color:var(--ink);font:400 18px/1.55 var(--text);overflow-x:hidden}body[data-page=heyjane]{--accent:#51445F}body[data-page=lensofviv]{--accent:#53664E}body[data-page=about]{--accent:#24495A}a{color:inherit} :focus-visible{outline:2px solid var(--blue);outline-offset:4px}.todo{background:#F2E6BD;color:var(--ink);padding:0 3px}
+nav{position:fixed;inset:0 0 auto;z-index:50;height:58px;display:flex;align-items:center;justify-content:space-between;padding:0 clamp(20px,4vw,64px);background:rgba(253,253,246,.97);border-bottom:1px solid var(--line);backdrop-filter:blur(8px)}.logo{font:30px var(--script);letter-spacing:1.4px;text-decoration:none;color:var(--navy);line-height:1}nav ul{display:flex;gap:clamp(18px,3vw,38px);list-style:none;align-items:center}nav li a{font:400 12px var(--body);letter-spacing:1.8px;text-transform:uppercase;text-decoration:none;color:var(--ink)}nav li a[aria-current]{color:var(--blue);font-weight:600}nav li a:hover{opacity:.65}nav li a.pill{background:var(--navy);color:var(--paper);padding:9px 17px;border-radius:2px}.page{display:none;padding-top:58px}.page.on{display:block}
+.script{font-family:var(--script);letter-spacing:1px;line-height:1}.offset{position:relative;display:inline-block;font-family:var(--serif);line-height:.9;color:var(--sage)}.offset::before{content:attr(data-t);position:absolute;left:-.025em;top:-.025em;color:transparent;-webkit-text-stroke:1px var(--navy)}.btn{display:inline-flex;align-items:center;justify-content:center;min-height:40px;padding:0 19px;border-radius:2px;background:var(--navy);color:var(--paper);font:400 11px var(--body);letter-spacing:1.7px;text-transform:uppercase;text-decoration:none;transition:background .2s,transform .2s}.btn:hover{background:var(--blue);transform:translateY(-2px)}.btn.line{background:transparent;color:var(--navy);box-shadow:inset 0 0 0 1px var(--navy)}.btn.line:hover{background:var(--navy);color:var(--paper)}
+/* home */
+.hero{background:var(--navy);color:var(--paper);padding:clamp(70px,10vh,110px) clamp(24px,8vw,120px) clamp(68px,9vh,100px);min-height:min(720px,calc(100vh - 58px));display:grid;grid-template-columns:minmax(0,1.15fr) minmax(300px,.85fr);gap:clamp(40px,7vw,100px);align-items:center}.hero .eyebrow,.eyebrow{font:400 11px var(--body);letter-spacing:2.3px;text-transform:uppercase;opacity:.8}.hero h1{max-width:780px;margin-top:28px;font:400 clamp(48px,6.2vw,86px)/1.04 var(--serif);letter-spacing:-1.5px}.hero h1 em{font-weight:400;color:#C2D0B9}.hero .lede{font:400 clamp(19px,2vw,24px)/1.45 var(--text);max-width:540px;margin:28px 0 30px;color:rgba(253,253,246,.88)}.hero .acts{display:flex;gap:12px;flex-wrap:wrap}.hero .btn{background:#D9E1D2;color:var(--navy)}.hero .btn.line{color:var(--paper);box-shadow:inset 0 0 0 1px rgba(253,253,246,.65);background:transparent}.hero .stage{position:relative;max-width:460px;width:100%;justify-self:end}.hero-art{position:relative;aspect-ratio:4/5;background:#E9E5ED;overflow:hidden;box-shadow:18px 18px 0 rgba(168,185,160,.42)}.hero-art img{width:100%;height:100%;object-fit:cover;display:block}.hero-art .project-image-fallback{position:absolute;inset:0;display:grid;place-content:center;text-align:center;color:var(--navy);font:italic 30px/1.2 var(--serif);letter-spacing:.2px;padding:28px}.hero-note{position:absolute;left:-28px;bottom:28px;background:var(--paper);color:var(--navy);padding:13px 18px;box-shadow:0 8px 25px #10252a20;font:400 13px var(--body);letter-spacing:.2px}.hero-note span{display:block;font:22px var(--script);color:var(--blue)}
+.work{padding:88px clamp(24px,8vw,120px) 42px}.sec-title{font:400 12px var(--body);letter-spacing:2.4px;text-transform:uppercase;margin-bottom:28px;color:#526568}.card{display:grid;grid-template-columns:1.05fr .95fr;min-height:390px;background:var(--cc);color:var(--paper);text-decoration:none;margin:0 0 30px;overflow:hidden;transition:transform .25s}.card:hover{transform:translateY(-3px)}.card .vis{position:relative;min-height:390px;display:flex;align-items:center;justify-content:center;padding:38px;background:rgba(0,0,0,.08);overflow:hidden}.card .vis::before{content:'';position:absolute;inset:24px;border:1px solid rgba(253,253,246,.38);pointer-events:none}.project-image{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;opacity:.92}.project-image-fallback{position:relative;z-index:1;text-align:center;font:italic 26px/1.2 var(--serif);color:rgba(253,253,246,.9);padding:20px}.card .txt{padding:clamp(30px,4vw,58px);display:flex;flex-direction:column;justify-content:center;gap:17px}.card h3{font:400 clamp(30px,3.2vw,43px)/1.08 var(--serif)}.card p{font:400 19px/1.45 var(--text);max-width:32em;color:rgba(253,253,246,.88)}.chips{display:flex;gap:7px;flex-wrap:wrap}.chips span{font:400 10px var(--body);letter-spacing:1px;text-transform:uppercase;border:1px solid rgba(253,253,246,.48);padding:5px 9px}.card .btn{align-self:flex-start;margin-top:5px;background:transparent;color:var(--paper);box-shadow:inset 0 0 0 1px rgba(253,253,246,.7)}.card .btn:hover{background:var(--paper);color:var(--ink)}.card.rev .vis{order:2}.card.rev .txt{order:1}
+/* case study pages */
+.cs-head{background:var(--accent);color:var(--paper);padding:70px clamp(24px,8vw,120px) 128px}.cs-head .script{font-size:clamp(48px,6vw,78px);display:block;color:#D4DDCE}.cs-head .offset{font-size:clamp(76px,11vw,150px);margin:-.02em 0 0 clamp(22px,4vw,58px);color:#C2D0B9}.cs-head .offset::before{-webkit-text-stroke:1px rgba(253,253,246,.7)}.cs-sub{font:400 clamp(19px,2vw,25px)/1.4 var(--text);max-width:850px;margin:24px 0 38px;color:rgba(253,253,246,.9)}.meta{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;border-top:1px solid rgba(253,253,246,.35);padding-top:20px;font:400 15px/1.4 var(--body)}.meta dt{font:500 10px var(--body);letter-spacing:1.7px;text-transform:uppercase;margin-bottom:6px;color:#D4DDCE}.cs-hero{margin:-78px clamp(24px,8vw,120px) 0;position:relative;z-index:1}.tldr{display:grid;grid-template-columns:repeat(3,1fr);gap:34px;padding:60px clamp(24px,8vw,120px) 22px}.tldr h2{font:500 11px var(--body);letter-spacing:1.6px;text-transform:uppercase;color:var(--accent);margin-bottom:8px}.tldr p{font:400 19px/1.45 var(--text)}.cs>section{display:grid;grid-template-columns:180px minmax(0,850px);gap:48px;padding:54px clamp(24px,8vw,120px);border-top:1px solid var(--line)}.cs>section.first{border-top:0}.cs>section>h2{font:400 25px/1.15 var(--serif);color:var(--accent);position:sticky;top:82px;align-self:start}.prose>*+*{margin-top:17px}.prose p,.prose ul,.prose ol,.prose h3{max-width:720px}.prose h3{font:500 17px var(--body);margin-top:30px}.prose ul{padding-left:22px}.prose li+li{margin-top:8px}.prose ul.finds{list-style:none;padding:0;max-width:760px}.finds li{padding:16px 0;border-top:1px solid var(--line);margin:0!important}.finds strong{display:block;font:500 18px/1.25 var(--body);margin-bottom:4px}.hmw{font:400 clamp(21px,2.2vw,27px)/1.35 var(--text);color:var(--accent);max-width:720px}.art{background:var(--sand);padding:38px;display:grid;place-items:center;margin-top:28px}.shot{position:relative;aspect-ratio:16/9;background:#E5E9E1;overflow:hidden;box-shadow:0 8px 28px rgba(23,41,43,.09)}.shot::after{content:'Project artifact';position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:16px;font:italic 22px var(--serif);color:var(--accent);opacity:.7}.shot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1} .cs-hero .shot{aspect-ratio:21/9}.cs-hero .shot::after{content:'Case study preview'}figure{margin-top:28px}figcaption{font:400 13px var(--body);margin-top:8px;color:#586668}table{width:100%;border-collapse:collapse;font:400 16px/1.4 var(--text)}th,td{text-align:left;vertical-align:top;padding:12px 18px 12px 0;border-bottom:1px solid var(--line)}th{font:500 10px var(--body);letter-spacing:1.5px;text-transform:uppercase}td:first-child{font-family:var(--body);font-size:13px;font-weight:500;width:40%}.next{display:block;background:var(--navy);color:var(--paper);padding:48px clamp(24px,8vw,120px);text-decoration:none}.next span{font:400 10px var(--body);letter-spacing:2px;text-transform:uppercase}.next strong{display:block;font:400 clamp(28px,4vw,48px)/1.1 var(--serif);margin-top:8px}
+.about{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(240px,.7fr);gap:70px;padding:72px clamp(24px,8vw,120px)}.about h1{font:400 clamp(42px,5vw,68px)/1.1 var(--serif);margin:18px 0 26px}.about p{font:400 21px/1.5 var(--text);max-width:720px}.about p+p{margin-top:17px}.skills{border-left:1px solid var(--line);padding-left:32px}.skills dt{font:500 10px var(--body);letter-spacing:1.5px;text-transform:uppercase;margin-top:22px}.skills dt:first-child{margin:0}.skills dd{font:400 17px/1.4 var(--text)}.band{background:var(--sage-pale);color:var(--navy);padding:56px clamp(24px,8vw,120px)}.band .script{font-size:clamp(48px,6vw,76px);display:block}.band .offset{font-size:clamp(76px,10vw,130px);margin-left:clamp(20px,4vw,56px);color:var(--navy)}.band .offset::before{-webkit-text-stroke:1px var(--blue)}.cta{background:var(--navy);color:var(--paper);padding:68px clamp(24px,8vw,120px) 42px}.cta .script{font-size:clamp(48px,6vw,76px);display:block;color:#D4DDCE}.cta .offset{font-size:clamp(72px,9vw,120px);margin-left:clamp(20px,4vw,56px);color:var(--sage)}.cta .offset::before{-webkit-text-stroke:1px var(--paper)}.cta .acts{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.cta .btn{background:#D9E1D2;color:var(--navy)}.cta small{display:block;margin-top:54px;font:400 11px var(--body);letter-spacing:1px;opacity:.65}
+@media(max-width:900px){.hero{grid-template-columns:1fr;gap:48px;padding:64px 28px 64px;min-height:0}.hero .stage{justify-self:start;max-width:360px;margin-left:22px}.hero h1{font-size:clamp(46px,10vw,70px)}.work{padding:64px 24px 24px}.card,.card.rev{grid-template-columns:1fr;min-height:0}.card .vis,.card.rev .vis{order:1;min-height:270px;padding:30px}.card .txt,.card.rev .txt{order:2;padding:30px}.cs-head{padding:54px 24px 104px}.meta{grid-template-columns:1fr 1fr;gap:18px}.cs-hero{margin:-68px 24px 0}.tldr{grid-template-columns:1fr;gap:22px;padding:48px 24px 18px}.cs>section{grid-template-columns:1fr;gap:14px;padding:42px 24px}.cs>section>h2{position:static}.art{padding:24px 14px}.about{grid-template-columns:1fr;gap:40px;padding:52px 24px}.skills{border-left:0;border-top:1px solid var(--line);padding:24px 0 0}.band,.cta,.next{padding-left:24px;padding-right:24px}}
+@media(max-width:520px){nav{height:54px;padding:0 16px}.logo{font-size:27px}nav ul{gap:13px}nav li a{font-size:10px;letter-spacing:1px}nav li a.pill{padding:7px 10px}.page{padding-top:54px}.hero{padding:54px 22px 56px}.hero h1{font-size:48px}.hero-note{left:-12px;bottom:18px}.card .vis{min-height:230px}.cs-head .offset{font-size:76px}.meta{font-size:13px}.about h1{font-size:42px}}
+</style></head>
+<body data-page="home">
+
+
+<nav aria-label="Main">
+<a class="logo" href="#home">vivian shen</a>
+<ul>
+<li><a href="#work" id="n-work">work</a></li>
+<li><a href="#about" id="n-about">about</a></li>
+<li><a class="pill" href="#contact">contact</a></li>
+</ul>
+</nav>
+<!-- HOME -->
+<main class="page on" id="home">
+<section class="hero"><div class="hero-copy"><p class="eyebrow">COGNITIVE SCIENCE · DATA · DESIGN</p><h1>Making sense of people, <em>then making things better.</em></h1><p class="lede">I’m Vivian, a UC Berkeley student exploring how human behavior, thoughtful research, and design can make everyday experiences feel more intuitive.</p><div class="acts"><a class="btn" href="#work">Explore my work</a><a class="btn line" href="#about">A little about me</a></div></div><div class="stage"><div class="hero-art"><img alt="Selected research and design work" onerror="this.style.display='none'" src="images/hey-jane-hero.jpg"/><div class="project-image-fallback">Research-led<br/>human-centered design</div></div><div class="hero-note"><span>curious by nature</span> grounded in how people think</div></div></section>
+<section class="work" id="work-list">
+<h2 class="sec-title">selected work</h2>
+<a class="card" href="#heyjane" style="--cc:var(--c-heyjane)">
+<div class="vis" data-use="t-stat"><img alt="Hey Jane research presentation cover" class="project-image" onerror="this.style.display='none'" src="images/hey-jane-hero.jpg"/><span class="project-image-fallback">HEY JANE · RESEARCH</span></div>
+<div class="txt">
+<h3>Hey Jane × Berkeley Innovation</h3>
+<p>Research and recommendations to help Gen Z move from caring about reproductive rights to sharing accurate information.</p>
+<div class="chips"><span>UX researcher</span><span>sprint 1 lead</span><span>client contact</span><span>20+ interviews</span></div>
+<span class="btn line">view case study</span>
+</div>
+</a>
+<a class="card rev" href="#lensofviv" style="--cc:var(--c-lens)">
+<div class="vis" data-use="t-phone"><img alt="LensOfViv mobile app interface screens" class="project-image" onerror="this.style.display='none'" src="images/lensofviv-hero.jpg"/><span class="project-image-fallback">LENSOFVIV · PRODUCT DESIGN</span></div>
+<div class="txt">
+<h3>LensOfViv</h3>
+<p>A mobile app that guides photographers from finding a location to a prepared, successful shoot.</p>
+<div class="chips"><span>solo researcher and designer</span><span>prototype</span><span>think-aloud tests</span></div>
+<span class="btn line">view case study</span>
+</div>
+</a>
+</section>
+</main>
+<!-- HEY JANE -->
+<main class="page" id="heyjane">
+<header class="cs-head">
+<h1 aria-label="Hey Jane: turning care into action"><span aria-hidden="true" class="script">turning care into</span><span aria-hidden="true" class="offset" data-t="ACTION">ACTION</span></h1>
+<p class="cs-sub">Hey Jane × Berkeley Innovation: helping Gen Z go from “I care” to “I’ll do something” about reproductive health information.</p>
+<dl class="meta">
+<div><dt>Role</dt><dd>UX researcher, sprint 1 lead, primary client contact</dd></div>
+<div><dt>Team</dt><dd>5 students: cognitive science, data science, design, business <mark class="todo">adjust</mark></dd></div>
+<div><dt>Timeline</dt><dd>Sept 29 to early Dec 2026, four sprints</dd></div>
+<div><dt>Methods</dt><dd>Competitive analysis, survey, 20+ interviews, affinity mapping, personas, journey maps, Crazy 8s</dd></div>
+</dl>
+</header>
+<div class="cs-hero"><figure class="shot" data-file="hey-jane-hero.jpg" style="margin:0"><img alt="Hey Jane final deck cover" onerror="this.remove()" src="images/hey-jane-hero.jpg"/></figure></div>
+<div class="tldr">
+<div><h2>The problem</h2><p>Gen Z says they care about reproductive rights, but few share, talk or act. Hey Jane’s ambassador program wasn’t reaching them.</p></div>
+<div><h2>What I did</h2><p>Led the research sprint and client communication: survey, interviews across five states, and synthesis into personas and journey maps.</p></div>
+<div><h2>The outcome</h2><p><mark class="todo">One line on what you delivered and how Hey Jane responded.</mark></p></div>
+</div>
+<div class="cs">
+<section class="first">
+<h2>Context</h2>
+<div class="prose">
+<p>Hey Jane is a virtual abortion care provider. Its Un-Whisper Network is an ambassador program for people who want to share abortion care information and push back on misinformation. The team also couldn’t tell whether anyone was reading its emails, and had little data on what college-aged Gen Z wants.</p>
+<p class="hmw">How might we evolve Hey Jane’s social media and Un-Whisper ambassador program to engage Gen Z and make them comfortable enough to share reproductive health information?</p>
+<div class="art" data-use="t-stat"></div>
+<h3>Constraints</h3>
+<ul>
+<li>A small marketing team, so every recommendation had to be low-lift.</li>
+<li>A $2k project budget, with research incentives capped at about $500.</li>
+<li>A sensitive topic: privacy, stigma and fear of backlash shaped how we recruited and interviewed.</li>
+<li>Hey Jane couldn’t share past patient research, and asked us not to interview current ambassadors.</li>
+</ul>
+</div>
+</section>
+<section>
+<h2>My role</h2>
+<div class="prose">
+<p>I turned a vague goal (“re-energize people”) into measurable research questions, then:</p>
+<ul>
+<li>Ran the client kickoff and check-ins.</li>
+<li>Designed the screener survey, helped write the interview guide, and got client feedback on it.</li>
+<li>Built the recruitment plan, interview tracker and scheduling flow, and coordinated outreach across five states.</li>
+<li>Set up the consent process and transcription.</li>
+<li>Presented our methods and survey findings at the midpoint. <mark class="todo">add other contributions</mark></li>
+</ul>
+</div>
+</section>
+<section>
+<h2>Process</h2>
+<div class="prose">
+<h3>1. Frame the scope</h3>
+<p>We mapped Hey Jane’s goal into six stages, from discovery to sustained impact, each with a goal and a metric the client could track. Our research focused on the middle stages: trust, motivation and sharing.</p>
+<figure><div class="shot" data-file="hey-jane-scope.jpg"><img alt="Six-stage funnel" onerror="this.remove()" src="images/hey-jane-scope.jpg"/></div><figcaption>The six-stage scope.</figcaption></figure>
+<h3>2. Research in three parts</h3>
+<p><strong>Competitive analysis</strong> of how other organizations use social media and run ambassador programs, to find what to borrow and where Hey Jane could stand out.</p>
+<p><strong>Screener survey</strong> (<mark class="todo">68</mark> responses) for breadth, and to recruit a varied interview pool across states, school types, insurance and living situations.</p>
+<p><strong>User interviews</strong> (<mark class="todo">N</mark> participants) for depth, with consent, skip-any-question rules and anonymous reporting.</p>
+<h3>3. Synthesis</h3>
+<p>We color-coded interview notes, affinity-mapped them into themes, and wrote one insight per cluster backed by anonymous quotes.</p>
+<figure><div class="shot" data-file="hey-jane-affinity.jpg"><img alt="Affinity map in FigJam" onerror="this.remove()" src="images/hey-jane-affinity.jpg"/></div><figcaption>Affinity map with names and schools removed.</figcaption></figure>
+<h3>4. Ideation and prioritization</h3>
+<p>Personas and journey maps, Crazy 8s on recruitment, incentives, events, structure and retention, then an impact vs. effort matrix that favored what Hey Jane already had.</p>
+</div>
+</section>
+<section>
+<h2>What we learned</h2>
+<div class="prose">
+<ul class="finds">
+<li><strong>Social media and friends are where Gen Z learns.</strong><mark class="todo">58 of 68</mark> picked social media and <mark class="todo">50 of 68</mark> picked friends, ahead of healthcare providers and school.</li>
+<li><strong>Hooks get attention, authenticity keeps it.</strong>People stop for a curious hook, leave if it feels like an ad, and stay for personal, credible content.</li>
+<li><strong>Sharing starts one-on-one.</strong>People open up to close friends who share their experience and won’t judge them.</li>
+<li><strong>The barrier isn’t caring, it’s knowing where to start.</strong>With little time and money, people act when there’s a visible, ready-made, low-effort way to join.</li>
+<li><strong>Feeling underinformed holds people back.</strong>Some ranked reproductive health highly but didn’t feel they knew enough to speak up.</li>
+</ul>
+<figure><div class="shot" data-file="hey-jane-survey.jpg"><img alt="Survey charts" onerror="this.remove()" src="images/hey-jane-survey.jpg"/></div><figcaption>Survey results with counts and n. Not representative: the sample skewed toward California public-university students.</figcaption></figure>
+<h3>Personas and journey maps</h3>
+<p>Resourceful Rosa grew up without support and wants to be the resource she never had. Engaged Erin is already vocal but wary of performative activism. Each journey map runs from awareness to loyalty, with opportunities like making a post easy to verify before sharing and giving ambassadors a five-minute first action.</p>
+<figure><div class="shot" data-file="hey-jane-journey.jpg"><img alt="Journey map for Rosa" onerror="this.remove()" src="images/hey-jane-journey.jpg"/></div><figcaption>Journey map for Resourceful Rosa.</figcaption></figure>
+</div>
+</section>
+<section>
+<h2>Recommendations</h2>
+<div class="prose">
+<p><mark class="todo">update with your final deliverable</mark></p>
+<ul class="finds">
+<li><strong>A tiered ambassador path.</strong>It starts with a five-minute action: send one resource to one friend.</li>
+<li><strong>A resource hub.</strong>Fact cards, post templates, and guidance on what to say and when to point to a doctor.</li>
+<li><strong>Peer-voiced content.</strong>Built on hooks plus credibility, not polished brand posts.</li>
+<li><strong>Quick wins first.</strong>Segment the email list and add “forward to a friend,” then bigger bets like campus events.</li>
+</ul>
+<figure><div class="shot" data-file="hey-jane-matrix.jpg"><img alt="Impact versus effort matrix" onerror="this.remove()" src="images/hey-jane-matrix.jpg"/></div><figcaption>Impact/effort matrix.</figcaption></figure>
+<figure><div class="shot" data-file="hey-jane-prototypes.jpg"><img alt="Sample posts" onerror="this.remove()" src="images/hey-jane-prototypes.jpg"/></div><figcaption><mark class="todo">3 to 5 sample posts or campaign concepts</mark></figcaption></figure>
+</div>
+</section>
+<section>
+<h2>Reflection</h2>
+<div class="prose">
+<ul>
+<li>Turning a fuzzy goal into testable questions is half of research.</li>
+<li>Recruiting is the hardest part. Our sample skewed toward California public-university students, so we tracked gaps and recruited to fill them.</li>
+<li>Sensitive topics need care at every step: consent, privacy, skip-any-question rules, anonymous reporting.</li>
+<li>Recommendations have to fit the client’s capacity, not just the research. <mark class="todo">add a personal reflection</mark></li>
+</ul>
+</div>
+</section>
+</div>
+<a class="next" href="#lensofviv" style="--nx:var(--c-lens)"><span>next case study</span><strong>LensOfViv</strong></a>
+</main>
+<!-- LENSOFVIV -->
+<main class="page" id="lensofviv">
+<header class="cs-head">
+<h1 aria-label="LensOfViv: from inspiration to the shot"><span aria-hidden="true" class="script">from inspiration to</span><span aria-hidden="true" class="offset" data-t="THE SHOT">THE SHOT</span></h1>
+<p class="cs-sub">LensOfViv: a mobile app that closes the gap between finding a beautiful location online and having a successful shoot there.</p>
+<dl class="meta">
+<div><dt>Role</dt><dd>Solo UX researcher and designer</dd></div>
+<div><dt>Context</dt><dd>UX design course project, UC Berkeley</dd></div>
+<div><dt>Timeline</dt><dd>Summer 2026</dd></div>
+<div><dt>Methods</dt><dd>3 interviews, empathy and journey maps, UI flow, prototype, 2 think-aloud tests</dd></div>
+</dl>
+</header>
+<div class="cs-hero"><figure class="shot" data-file="lensofviv-hero.jpg" style="margin:0"><img alt="LensOfViv app screens" onerror="this.remove()" src="images/lensofviv-hero.jpg"/></figure></div>
+<div class="tldr">
+<div><h2>The problem</h2><p>Photographers piece together TikTok, Google Maps and friends’ advice, and still show up to locations unprepared.</p></div>
+<div><h2>What I did</h2><p>Interviewed three photographers, designed an app around what they told me, and tested a prototype with two people.</p></div>
+<div><h2>What I found</h2><p>A tide alert changed a real decision. Filters, tips and labels needed work, and I know exactly where.</p></div>
+</div>
+<div class="cs">
+<section class="first">
+<h2>The problem</h2>
+<div class="prose">
+<p>Photographers, especially beginners and people in a new area, struggle to find beautiful, accessible places to shoot. Search results lean toward crowded tourist sites and leave out light, weather, parking, access and what a place is really like.</p>
+<p class="hmw">Photographers need one place to discover locations that fit their style and logistics, and to know the best time and conditions to shoot them.</p>
+<div class="art" data-use="t-phone"></div>
+</div>
+</section>
+<section>
+<h2>Research</h2>
+<div class="prose">
+<p>I interviewed three college photographers about how they find locations and what they wished they had known. Two told me about trips that failed for reasons no platform warned them about: a beach too flooded at high tide to reach the sand, and a Big Sur flower spot they hiked to and never found.</p>
+<ul class="finds">
+<li><strong>No single platform does the job.</strong>All three combined TikTok, Google Maps, Pinterest and friends for every search.</li>
+<li><strong>Lighting and weather come first.</strong>My original hypothesis held.</li>
+<li><strong>Crowds and hidden gems matter more than expected.</strong>People want niche spots that aren’t overrun.</li>
+<li><strong>Knowing the spot isn’t enough.</strong>Users struggle to find the right angle once they arrive, so they want a pinned place to stand.</li>
+<li><strong>Logistics matter as much as creativity.</strong>Parking, transit, fees and connectivity decided whether a trip worked.</li>
+</ul>
+<figure><div class="shot" data-file="lensofviv-empathy.jpg"><img alt="Empathy map and journey map" onerror="this.remove()" src="images/lensofviv-empathy.jpg"/></div><figcaption>Empathy map and journey map.</figcaption></figure>
+<p>I kept the core idea and added a community page for real tips, crowd and hidden-gem labels, and logistics treated as equal to creative details.</p>
+</div>
+</section>
+<section>
+<h2>Design</h2>
+<div class="prose">
+<p>Each feature answers something I heard in an interview.</p>
+<table>
+<thead><tr><th>Feature</th><th>What it answers</th></tr></thead>
+<tbody>
+<tr><td>Feed with hidden gem and popular labels</td><td>Replaces passive TikTok scrolling with filterable, honest listings.</td></tr>
+<tr><td>Search filters, including free only</td><td>Nobody knew fees, crowds or transit access until they arrived.</td></tr>
+<tr><td>Location profile with tide alert</td><td>The Santa Barbara beach that was unreachable at high tide.</td></tr>
+<tr><td>Shot spots map with pinned angles</td><td>Needing the exact place to stand. The most interview-driven screen.</td></tr>
+<tr><td>Community tips</td><td>Replaces “ask a friend” when online research failed.</td></tr>
+<tr><td>Trip planner with suggested alarm</td><td>Planning anxiety around timing and getting there.</td></tr>
+<tr><td>On-site mode with offline guides</td><td>Losing signal on the drive down Big Sur.</td></tr>
+</tbody>
+</table>
+<figure><div class="shot" data-file="lensofviv-flow.jpg"><img alt="UI flow" onerror="this.remove()" src="images/lensofviv-flow.jpg"/></div><figcaption>UI flow from discovery to on-site mode.</figcaption></figure>
+<figure><div class="shot" data-file="lensofviv-shotmap.jpg"><img alt="Shot spots map" onerror="this.remove()" src="images/lensofviv-shotmap.jpg"/></div><figcaption>Shot spots map: tap a pin for a sample composition, lens suggestion and directions.</figcaption></figure>
+</div>
+</section>
+<section>
+<h2>Testing</h2>
+<div class="prose">
+<p>I ran two think-aloud tests with the same script and task: find a location, learn what you’d want before visiting, and work out when and how you’d get there. I expected friction on the conditions forecast and on-site screens. I was wrong; people got stuck elsewhere.</p>
+<h3>What worked</h3>
+<ul class="finds">
+<li><strong>The tide alert changed a decision.</strong>One tester chose not to go once they saw the tide was rising.</li>
+<li><strong>The shot spots map impressed both testers.</strong>One suggested ordering stops by light and time of day.</li>
+<li><strong>Busy hours and parking felt thoughtful.</strong></li>
+</ul>
+<h3>What I’d change</h3>
+<ul class="finds">
+<li><strong>Every card opened the same location.</strong>A prototype limit, but it made testers doubt the app. Each card should open its own page.</li>
+<li><strong>Filters didn’t visibly change results.</strong>People assumed they did nothing. They should update the feed.</li>
+<li><strong>Community tips went unnoticed.</strong>The star rating should open tips, which also keep their own tab.</li>
+<li><strong>Condition labels were too light to read.</strong>Increase weight and contrast on the on-site screen.</li>
+<li><strong>“Best time” and “light” were confusing.</strong>Clarify labels, and add exact fees and price filtering.</li>
+</ul>
+</div>
+</section>
+<section>
+<h2>Reflection</h2>
+<div class="prose">
+<ul>
+<li><strong>Test early with rough prototypes.</strong> The most useful feedback came from confusion an MVP would have caught.</li>
+<li><strong>What I’d do differently:</strong> run tests before the design looked polished. Waiting made me attached to decisions users challenged anyway.</li>
+<li><strong>Next:</strong> route optimization between shot spots based on real-time lighting and crowd conditions.</li>
+</ul>
+<p><mark class="todo">Link to the live Figma prototype</mark></p>
+</div>
+</section>
+</div>
+<a class="next" href="#heyjane" style="--nx:var(--c-heyjane)"><span>next case study</span><strong>Hey Jane × Berkeley Innovation</strong></a>
+</main>
+<!-- ABOUT -->
+<main class="page" id="about">
+<header class="band"><h1 aria-label="About me"><span aria-hidden="true" class="script">about</span><span aria-hidden="true" class="offset" data-t="ME">ME</span></h1></header>
+<div class="about">
+<div class="prose">
+<p>I’m a student at UC Berkeley who researches and designs for people who care about something but get stuck on how to start. My work so far runs from reproductive health outreach for a national care provider to a photography app I built for my own community.</p>
+<p>I’m most useful at the start of a project: turning a vague goal into questions, recruiting the right people, and getting from interview notes to a decision a small team can act on.</p>
+<p>I also take photos. <a href="#">See my photography</a> <mark class="todo">link your photo site</mark></p>
+<p><mark class="todo">One or two sentences on what you’re looking for.</mark></p>
+</div>
+<dl class="skills">
+<dt>Research</dt><dd>Interviews, surveys, competitive analysis, affinity mapping, personas, journey maps, think-aloud testing</dd>
+<dt>Design</dt><dd>Crazy 8s, UI flows, prototyping, impact/effort prioritization</dd>
+<dt>Tools</dt><dd>Figma, FigJam <mark class="todo">add yours</mark></dd>
+</dl>
+</div>
+</main>
+<footer class="cta" id="contact">
+<h2 aria-label="Want to work together?"><span aria-hidden="true" class="script">want to work</span><span aria-hidden="true" class="offset" data-t="TOGETHER?">TOGETHER?</span></h2>
+<div class="acts">
+<a class="btn" href="mailto:vivian.shen@berkeley.edu">vivian.shen@berkeley.edu</a>
+<a class="btn line" href="#">LinkedIn <mark class="todo">link</mark></a>
+<a class="btn line" href="#">Resume <mark class="todo">link</mark></a>
+</div>
+<small>© 2026 Vivian Shen</small>
+</footer>
+<script>document.querySelectorAll(".project-image, .hero-art img").forEach(img => { img.addEventListener("error", () => { img.style.display = "none"; }); });
+  document.querySelectorAll('[data-use]').forEach(el => { const t=document.getElementById(el.dataset.use); if(t) el.append(t.content.cloneNode(true)); });
+  const pages = ['home','heyjane','lensofviv','about'];
+  const titles = {home:'Vivian Shen | Research, Design & Human Behavior',heyjane:'Hey Jane × Berkeley Innovation | Vivian Shen',lensofviv:'LensOfViv | Vivian Shen',about:'About | Vivian Shen'};
+  function route() {
+    let h = location.hash.slice(1) || 'home';
+    const target = (h === 'work' || h === 'contact') ? h : null;
+    if (target === 'work') h = 'home';
+    if (target === 'contact') h = pages.find(p => document.getElementById(p).classList.contains('on')) || 'home';
+    if (!pages.includes(h)) h = 'home';
+    pages.forEach(p => document.getElementById(p).classList.toggle('on', p === h));
+    document.body.dataset.page = h; document.title = titles[h];
+    const set = (id, on) => { const a = document.getElementById(id); if(a) on ? a.setAttribute('aria-current','page') : a.removeAttribute('aria-current'); };
+    set('n-work', target === 'work' || h === 'heyjane' || h === 'lensofviv'); set('n-about', h === 'about');
+    if (target === 'work') document.getElementById('work-list').scrollIntoView();
+    else if (target === 'contact') document.getElementById('contact').scrollIntoView();
+    else window.scrollTo(0, 0);
+  }
+  addEventListener('hashchange', route); route();</script>
+</body>
+</html>
